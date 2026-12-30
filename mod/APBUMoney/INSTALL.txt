@@ -1,0 +1,31 @@
+APBUMoney v1.0.0 - quick install
+================================
+
+1. Install UE4SS 4.0.0 for ALL PASSENGERS BUCKLE UP (Demo).
+   https://github.com/UE4SS-RE/RE-UE4SS/releases
+
+2. Copy this whole "APBUMoney" folder into:
+   <game>\TrashJet\Binaries\Win64\ue4ss\Mods\
+
+3. Add this line to:
+   <game>\TrashJet\Binaries\Win64\ue4ss\Mods\mods.txt
+
+   APBUMoney : 1
+
+   Put it before the built-in "Keybinds : 1" line.
+
+4. Fully exit and restart the game.
+
+5. In UE4SS.log you should see:
+   [APBUMoney] Loaded. F8 = add $10000 to company money (host/authority only, cap $99999)
+
+In game:
+  - Host your own room (or play solo) and enter the match.
+  - Press F8 once to add $10,000 to the room's company money.
+  - Press F8 again to add more; the total stops at $99,999.
+  - This only works on the host/authority side. Guests get "Money: skipped - host/authority only".
+  - Only TJGameState.Money is changed. QuotaEarned / Quota / day / flights are untouched.
+
+Do not enable APBUMoney and APBUFly at the same time: both bind F8.
+Full documentation: https://github.com/xsfnb/APBUMoney
+License: MIT (see LICENSE in this folder)
