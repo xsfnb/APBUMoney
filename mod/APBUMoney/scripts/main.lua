@@ -1,3 +1,4 @@
+-- Author: xsfnb | Official repository: https://github.com/xsfnb/APBUMoney | License: MIT
 --[[
     APBUMoney - standalone UE4SS Lua mod for ALL PASSENGERS BUCKLE UP (Demo)
 
@@ -125,3 +126,5 @@ log(string.format(
     "Loaded. F8 = add $%d to company money (host/authority only, cap $%d)",
     MONEY_ADD_AMOUNT, MONEY_CAP
 ))
+
+log("Author: xsfnb | Official repository: https://github.com/xsfnb/APBUMoney | License: MIT")

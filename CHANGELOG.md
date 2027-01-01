@@ -1,5 +1,10 @@
 # Changelog
 
+
+## v1.0.1 - 2027-01-02
+
+- Added author/provenance branding: AUTHOR.txt, README signature, Lua header and startup log with xsfnb and the official repository.
+
 ## v1.0.0 - 2026-12-30
 
 - Initial standalone release, extracted from the F8 feature of the larger APBUFly mod.

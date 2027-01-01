@@ -1,0 +1,8 @@
+Mod: APBUMoney
+Author: xsfnb
+Official repository: https://github.com/xsfnb/APBUMoney
+Official releases: https://github.com/xsfnb/APBUMoney/releases
+License: MIT (see LICENSE)
+
+Official builds are free. If you paid for this mod, you were sold a
+repackaged copy; please check the official repository above.

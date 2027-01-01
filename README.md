@@ -1,5 +1,8 @@
 # APBUMoney
 
+> **作者：xsfnb** · 官方仓库：[github.com/xsfnb/APBUMoney](https://github.com/xsfnb/APBUMoney)
+> 官方版本免费发布；如果你是从其他渠道购买或下载的，请核对上面的官方仓库和 Release。
+
 一个面向 **ALL PASSENGERS BUCKLE UP（Demo）** 的独立 UE4SS Lua 模组：按 **F8** 给房间里的公司资金加 **$10,000**，仅**房主/服务器权威**生效，最高累计到 **$99,999**。
 
 本仓库是从 APBUFly 的 F8 加钱实现中提取出的独立版本，只包含这一个功能。
@@ -101,10 +104,10 @@ local MONEY_CAP = 99999
 仓库根目录的 `build.ps1` 会生成一个只包含 `APBUMoney` 模组文件夹的发布 zip：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\build.ps1 -Version 1.0.0
+powershell -ExecutionPolicy Bypass -File .\build.ps1 -Version 1.0.1
 ```
 
-输出文件为 `dist\APBUMoney-v1.0.0.zip`。把 `APBUMoney` 文件夹解压到 `ue4ss\Mods\` 即可。
+输出文件为 `dist\APBUMoney-v1.0.1.zip`。把 `APBUMoney` 文件夹解压到 `ue4ss\Mods\` 即可。
 
 ## 仓库结构
 
